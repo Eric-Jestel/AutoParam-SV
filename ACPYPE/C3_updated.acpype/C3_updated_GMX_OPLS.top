@@ -1,0 +1,14 @@
+; C3_updated_GMX_OPLS.top created by acpype (Rev: 403) on Mon Jun  2 13:46:35 2025
+
+; Include forcefield parameters
+#include "ffoplsaa.itp"
+
+; Include C3_updated_GMX.itp topology
+#include "C3_updated_GMX.itp"
+
+[ system ]
+ C3_updated
+
+[ molecules ]
+; Compound        nmols
+ C3_updated       1     

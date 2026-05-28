@@ -1,0 +1,50 @@
+You are running Q-Chem version: 6.2.1-1
+
+#
+# job setting
+#
+local host:  minerva-14.its.albany.edu
+current dir: /network/rit/lab/RNAILabs/users/ej276743/SelU/Param/test2
+input file:  QUE/QChem_input_QUE
+output file: QUE/QChem_output_QUE
+nprocs     : 1
+nthreads   : 256
+#
+# qchem installation setting
+#
+QC:          /network/rit/lab/ChenRNALab/bin/Q-Chem6.2
+QCAUX:       /network/rit/lab/ChenRNALab/bin/Q-Chem6.2/qcaux
+QCPROG:      /network/rit/lab/ChenRNALab/bin/Q-Chem6.2/exe/qcprog.exe_s
+QCPROG_S:    /network/rit/lab/ChenRNALab/bin/Q-Chem6.2/exe/qcprog.exe_s
+PARALLEL:    -DSERIAL
+QCMPI:       seq
+#
+# qchem directory setting
+#
+qcrun:       qchem1312904
+QCSCRATCH:   /tmp/scratch
+QCLOCALSCR:  
+QCTMPDIR:    /tmp/scratch
+QCFILEPREF:  /tmp/scratch/qchem1312904
+QCSAVEDIR:   
+workdirs:    /tmp/scratch/qchem1312904
+workdir0:    /tmp/scratch/qchem1312904
+partmpdirs =  
+#
+# parallel setting
+#
+QCRSH:           ssh
+QCMPI:           seq
+QCMPIRUN:        
+QCMACHINEFILE:   /tmp/scratch/qchem1312904/hostfile
+minerva-14
+
+#
+# env setting
+#
+exported envs:   QC QCAUX QCSCRATCH QCRUNNAME QCFILEPREF QCPROG QCPROG_S GUIFILE
+Error in Q-Chem run part 1
+remove work dirs /tmp/scratch/qchem1312904.0 -- /tmp/scratch/qchem1312904.0
+rm -rf /tmp/scratch/qchem1312904.0
+rm -rf /tmp/scratch/qchem1312904
+Error in the Q-Chem run

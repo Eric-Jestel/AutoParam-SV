@@ -1,0 +1,204 @@
+
+
+          MOPAC Job: "H2_opt_mopac.mop" ended normally on Jun  3, 2025, at 13:21.
+
+                                                                          **
+ **                              MOPAC v22.0.6                                **
+ **                                                                           **
+ *******************************************************************************
+ **          Digital Object Identifier (DOI): 10.5281/zenodo.6511958          **
+ **    Visit the DOI location for information on how to cite this program.    **
+ *******************************************************************************
+
+                              PM7 CALCULATION RESULTS
+
+ *******************************************************************************
+ *  CALCULATION DONE:                                Tue Jun  3 13:21:39 2025  *
+ *
+ *
+ *
+ *                 CHARGE ON SYSTEM = 0
+ *
+ *
+ *
+ *  T=         - A TIME OF 172800.0 SECONDS REQUESTED
+ *  DUMP=N     - RESTART FILE WRITTEN EVERY 7200.0 SECONDS REQUESTED
+ *  ENPART     - ENERGY TO BE PARTITIONED INTO COMPONENTS
+ *******************************************************************************
+CHARGE=0 ENPART
+
+
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+
+     1       H          0.35280000  *   0.00000000  *   0.00000000  *
+     2       H         -0.35280000  *   0.00000000  *   0.00000000  *
+
+
+
+          CARTESIAN COORDINATES 
+
+    NO.       ATOM           X           Y           Z
+
+     1         H          0.3528      0.0000      0.0000
+     2         H         -0.3528      0.0000      0.0000
+
+ General Reference for PM7:
+ "Optimization of Parameters for Semiempirical Methods VI: More Modifications to the 
+ NDDO Approximations and Re-optimization of Parameters", J. J. P. Stewart, J. Mol. Mod., 1:32, 19 (2013)
+ https://link.springer.com/article/10.1007/s00894-012-1667-x
+
+           Empirical Formula: H2  =     2 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   D*h 
+
+
+      RHF CALCULATION, NO. OF DOUBLY OCCUPIED LEVELS = 1
+
+
+          Geometry optimization using EF
+
+          DIAGONAL MATRIX USED AS START HESSIAN
+
+ CYCLE:     1 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:   117.074 HEAT: -29.88253
+ CYCLE:     2 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:    50.297 HEAT: -31.48427
+ CYCLE:     3 TIME:   0.000 TIME LEFT:  2.00D  GRAD.:     7.410 HEAT: -32.00023
+ CYCLE:     4 TIME:   0.004 TIME LEFT:  2.00D  GRAD.:     0.594 HEAT: -32.01063
+
+     GRADIENT =  0.59414 IS LESS THAN CUTOFF =  1.00000
+
+
+
+ -------------------------------------------------------------------------------
+ CHARGE=0 ENPART
+
+
+
+
+     GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF).     
+     SCF FIELD WAS ACHIEVED                                   
+
+
+                              PM7 CALCULATION
+                                                       MOPAC v22.0.6 Linux
+                                                       Tue Jun  3 13:21:39 2025
+
+
+
+
+          FINAL HEAT OF FORMATION =        -32.01063 KCAL/MOL =    -133.93249 KJ/MOL
+
+
+          COSMO AREA              =         27.33 SQUARE ANGSTROMS
+          COSMO VOLUME            =         13.10 CUBIC ANGSTROMS
+
+          GRADIENT NORM           =          0.59414          =       0.42012 PER ATOM
+          IONIZATION POTENTIAL    =         15.028751 EV
+          HOMO LUMO ENERGIES (EV) =        -15.029  7.038
+          NO. OF FILLED LEVELS    =          1
+          MOLECULAR WEIGHT        =          2.0158         POINT GROUP:  D*h 
+
+          MOLECULAR DIMENSIONS (Angstroms)
+
+            Atom       Atom       Distance
+            H     2    H     1     0.75921
+            H     2    H     1     0.00000
+            H     1    H     2     0.00000
+
+
+          SCF CALCULATIONS        =          6
+
+          WALL-CLOCK TIME         =      0.020 SECONDS
+          COMPUTATION TIME        =      0.015 SECONDS
+
+
+
+
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+
+     1       H          0.37960373  *  -0.00000000  *  -0.00000000  *
+     2       H         -0.37960373  *  -0.00000000  *  -0.00000000  *
+
+                             CARTESIAN COORDINATES
+
+   1    H        0.379603732    -0.000000000    -0.000000001
+   2    H       -0.379603731    -0.000000000    -0.000000001
+
+
+           Empirical Formula: H2  =     2 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   D*h 
+
+
+                  EIGENVALUES  
+ -15.02875   7.03818
+
+
+              NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS
+
+  ATOM NO.   TYPE          CHARGE      No. of ELECS.   s-Pop       
+    1          H          -0.000000        1.0000     1.00000
+    2          H           0.000000        1.0000     1.00000
+ DIPOLE           X         Y         Z       TOTAL
+ POINT-CHG.    -0.000     0.000     0.000     0.000
+ HYBRID         0.000     0.000     0.000     0.000
+ SUM           -0.000     0.000     0.000     0.000
+
+
+          ATOMIC ORBITAL ELECTRON POPULATIONS
+
+     Atom    s   
+    1  H   1.00000
+    2  H   1.00000
+
+            For more detail of energy partitioning, add keyword 'LARGE'
+
+                    Total contribution from hydrogen bonds:         0.000 disp.:   -0.002 Tot:    -0.002 kcal/mol
+
+
+
+
+***  SUMMARY OF ENERGY PARTITION  ***
+ ---------------------------------------
+     ONE-CENTER TERMS
+
+ ELECTRON-NUCLEAR  (ONE-ELECTRON)          -22.1402 EV
+ ELECTRON-ELECTRON (TWO-ELECTRON)            7.0748 EV
+
+ TOTAL OF ONE-CENTER TERMS                 -15.0654 EV
+ ---------------------------------------
+     TWO-CENTER TERMS
+
+ RESONANCE ENERGY                          -10.7242 EV
+ EXCHANGE ENERGY                            -5.6714 EV
+
+ EXCHANGE + RESONANCE ENERGY:              -16.3956 EV
+
+ ELECTRON-ELECTRON REPULSION                11.3428 EV
+ ELECTRON-NUCLEAR ATTRACTION               -22.6855 EV
+ NUCLEAR-NUCLEAR REPULSION                  14.7567 EV
+
+ TOTAL ELECTROSTATIC INTERACTION             3.4140 EV
+
+ GRAND TOTAL OF TWO-CENTER TERMS           -12.9816 EV
+ ---------------------------------------
+ ETOT (EONE + ETWO)                        -28.0470 EV
+
+
+
+ **********************
+ *                    *
+ * JOB ENDED NORMALLY *
+ *                    *
+ **********************
+
+
+
+ TOTAL JOB TIME:             0.02 SECONDS
+
+ == MOPAC DONE ==

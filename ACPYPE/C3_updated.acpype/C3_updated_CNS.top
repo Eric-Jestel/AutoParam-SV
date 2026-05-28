@@ -1,0 +1,352 @@
+Remarks C3_updated_CNS.top created by acpype (Rev: 403) on Mon Jun  2 13:46:35 2025
+
+set echo=false end
+
+autogenerate angles=True dihedrals=True end
+
+{ atomType  mass }
+MASS c3_     12.010
+MASS c_      12.010
+MASS o_      16.000
+MASS os_     16.000
+MASS c2_     12.010
+MASS na_     14.010
+MASS cc_     12.010
+MASS ca_     12.010
+MASS nd_     14.010
+MASS n2_     14.010
+MASS hc_      1.008
+MASS h1_      1.008
+MASS ha_      1.008
+MASS h4_      1.008
+
+RESIdue CCC
+
+GROUP
+
+{ atomName  atomType  Charge }
+ATOM C     TYPE= c3_   CHARGE=  -0.6158 END
+ATOM C1    TYPE= c_    CHARGE=   0.8865 END
+ATOM O     TYPE= o_    CHARGE=  -0.5891 END
+ATOM O1    TYPE= os_   CHARGE=  -0.4262 END
+ATOM C2    TYPE= c3_   CHARGE=   0.0084 END
+ATOM C3    TYPE= c2_   CHARGE=  -0.3341 END
+ATOM C4    TYPE= c2_   CHARGE=   0.2652 END
+ATOM C5    TYPE= c3_   CHARGE=  -0.4069 END
+ATOM C6    TYPE= c3_   CHARGE=  -0.5516 END
+ATOM C7    TYPE= c3_   CHARGE=   0.5181 END
+ATOM C8    TYPE= c2_   CHARGE=  -0.6007 END
+ATOM C9    TYPE= c2_   CHARGE=   0.4150 END
+ATOM C10   TYPE= c3_   CHARGE=  -0.4792 END
+ATOM C11   TYPE= c3_   CHARGE=  -0.5723 END
+ATOM N     TYPE= na_   CHARGE=   0.6177 END
+ATOM C12   TYPE= cc_   CHARGE=  -0.6883 END
+ATOM C13   TYPE= cc_   CHARGE=   0.5912 END
+ATOM C14   TYPE= ca_   CHARGE=  -0.1108 END
+ATOM C15   TYPE= ca_   CHARGE=  -0.1345 END
+ATOM C16   TYPE= ca_   CHARGE=  -0.1115 END
+ATOM C17   TYPE= ca_   CHARGE=  -0.1713 END
+ATOM C18   TYPE= ca_   CHARGE=  -0.1122 END
+ATOM C19   TYPE= ca_   CHARGE=  -0.1697 END
+ATOM N1    TYPE= nd_   CHARGE=  -0.3926 END
+ATOM N2    TYPE= n2_   CHARGE=  -0.2796 END
+ATOM H     TYPE= hc_   CHARGE=   0.1722 END
+ATOM H1    TYPE= hc_   CHARGE=   0.1722 END
+ATOM H2    TYPE= hc_   CHARGE=   0.1722 END
+ATOM H3    TYPE= h1_   CHARGE=   0.1203 END
+ATOM H4    TYPE= h1_   CHARGE=   0.1203 END
+ATOM H5    TYPE= ha_   CHARGE=   0.1576 END
+ATOM H6    TYPE= hc_   CHARGE=   0.1211 END
+ATOM H7    TYPE= hc_   CHARGE=   0.1211 END
+ATOM H8    TYPE= hc_   CHARGE=   0.1211 END
+ATOM H9    TYPE= hc_   CHARGE=   0.1468 END
+ATOM H10   TYPE= hc_   CHARGE=   0.1468 END
+ATOM H11   TYPE= hc_   CHARGE=  -0.0320 END
+ATOM H12   TYPE= hc_   CHARGE=  -0.0320 END
+ATOM H13   TYPE= ha_   CHARGE=   0.1894 END
+ATOM H14   TYPE= hc_   CHARGE=   0.1262 END
+ATOM H15   TYPE= hc_   CHARGE=   0.1262 END
+ATOM H16   TYPE= hc_   CHARGE=   0.1262 END
+ATOM H17   TYPE= h1_   CHARGE=   0.1936 END
+ATOM H18   TYPE= h1_   CHARGE=   0.1936 END
+ATOM H19   TYPE= h4_   CHARGE=   0.2918 END
+ATOM H20   TYPE= ha_   CHARGE=   0.1350 END
+ATOM H21   TYPE= ha_   CHARGE=   0.1372 END
+ATOM H22   TYPE= ha_   CHARGE=   0.1431 END
+ATOM H23   TYPE= ha_   CHARGE=   0.1342 END
+ATOM H24   TYPE= ha_   CHARGE=   0.1401 END
+
+{ Bonds: atomName1  atomName2 }
+BOND C     H    
+BOND C     H1   
+BOND C     H2   
+BOND C2    H3   
+BOND C2    H4   
+BOND C3    H5   
+BOND C5    H6   
+BOND C5    H7   
+BOND C5    H8   
+BOND C6    H9   
+BOND C6    H10  
+BOND C7    H11  
+BOND C7    H12  
+BOND C8    H13  
+BOND C10   H14  
+BOND C10   H15  
+BOND C10   H16  
+BOND C11   H17  
+BOND C11   H18  
+BOND C12   H19  
+BOND C15   H20  
+BOND C16   H21  
+BOND C17   H22  
+BOND C18   H23  
+BOND C19   H24  
+BOND C     C1   
+BOND C1    O    
+BOND C1    O1   
+BOND O1    C2   
+BOND C2    C3   
+BOND C3    C4   
+BOND C4    C5   
+BOND C4    C6   
+BOND C6    C7   
+BOND C7    C8   
+BOND C8    C9   
+BOND C9    C10  
+BOND C9    C11  
+BOND C11   N    
+BOND N     C12  
+BOND N     N2   
+BOND C12   C13  
+BOND C13   C14  
+BOND C13   N1   
+BOND C14   C15  
+BOND C14   C19  
+BOND C15   C16  
+BOND C16   C17  
+BOND C17   C18  
+BOND C18   C19  
+BOND N1    N2   
+
+{ Angles: atomName1 atomName2 atomName3}
+ANGLe C1    C     H    
+ANGLe C1    C     H1   
+ANGLe C1    C     H2   
+ANGLe O1    C2    H3   
+ANGLe O1    C2    H4   
+ANGLe C2    C3    H5   
+ANGLe C3    C2    H3   
+ANGLe C3    C2    H4   
+ANGLe C4    C3    H5   
+ANGLe C4    C5    H6   
+ANGLe C4    C5    H7   
+ANGLe C4    C5    H8   
+ANGLe C4    C6    H9   
+ANGLe C4    C6    H10  
+ANGLe C6    C7    H11  
+ANGLe C6    C7    H12  
+ANGLe C7    C6    H9   
+ANGLe C7    C6    H10  
+ANGLe C7    C8    H13  
+ANGLe C8    C7    H11  
+ANGLe C8    C7    H12  
+ANGLe C9    C8    H13  
+ANGLe C9    C10   H14  
+ANGLe C9    C10   H15  
+ANGLe C9    C10   H16  
+ANGLe C9    C11   H17  
+ANGLe C9    C11   H18  
+ANGLe N     C11   H17  
+ANGLe N     C11   H18  
+ANGLe N     C12   H19  
+ANGLe C13   C12   H19  
+ANGLe C14   C15   H20  
+ANGLe C14   C19   H24  
+ANGLe C15   C16   H21  
+ANGLe C16   C15   H20  
+ANGLe C16   C17   H22  
+ANGLe C17   C16   H21  
+ANGLe C17   C18   H23  
+ANGLe C18   C17   H22  
+ANGLe C18   C19   H24  
+ANGLe C19   C18   H23  
+ANGLe H     C     H1   
+ANGLe H     C     H2   
+ANGLe H1    C     H2   
+ANGLe H3    C2    H4   
+ANGLe H6    C5    H7   
+ANGLe H6    C5    H8   
+ANGLe H7    C5    H8   
+ANGLe H9    C6    H10  
+ANGLe H11   C7    H12  
+ANGLe H14   C10   H15  
+ANGLe H14   C10   H16  
+ANGLe H15   C10   H16  
+ANGLe H17   C11   H18  
+ANGLe C     C1    O    
+ANGLe C     C1    O1   
+ANGLe C1    O1    C2   
+ANGLe O     C1    O1   
+ANGLe O1    C2    C3   
+ANGLe C2    C3    C4   
+ANGLe C3    C4    C5   
+ANGLe C3    C4    C6   
+ANGLe C4    C6    C7   
+ANGLe C5    C4    C6   
+ANGLe C6    C7    C8   
+ANGLe C7    C8    C9   
+ANGLe C8    C9    C10  
+ANGLe C8    C9    C11  
+ANGLe C9    C11   N    
+ANGLe C10   C9    C11  
+ANGLe C11   N     C12  
+ANGLe C11   N     N2   
+ANGLe N     C12   C13  
+ANGLe N     N2    N1   
+ANGLe C12   N     N2   
+ANGLe C12   C13   C14  
+ANGLe C12   C13   N1   
+ANGLe C13   C14   C15  
+ANGLe C13   C14   C19  
+ANGLe C13   N1    N2   
+ANGLe C14   C13   N1   
+ANGLe C14   C15   C16  
+ANGLe C14   C19   C18  
+ANGLe C15   C14   C19  
+ANGLe C15   C16   C17  
+ANGLe C16   C17   C18  
+ANGLe C17   C18   C19  
+
+{ Proper Dihedrals: name1 name2 name3 name4 }
+DIHEdral C1    O1    C2    H3   
+DIHEdral C1    O1    C2    H4   
+DIHEdral H     C     C1    O    
+DIHEdral H1    C     C1    O    
+DIHEdral H2    C     C1    O    
+DIHEdral H     C     C1    O1   
+DIHEdral H1    C     C1    O1   
+DIHEdral H2    C     C1    O1   
+DIHEdral O1    C2    C3    H5   
+DIHEdral C3    C4    C5    H6   
+DIHEdral C3    C4    C5    H7   
+DIHEdral C3    C4    C5    H8   
+DIHEdral C3    C4    C6    H9   
+DIHEdral C3    C4    C6    H10  
+DIHEdral C4    C3    C2    H3   
+DIHEdral C4    C3    C2    H4   
+DIHEdral C4    C6    C7    H11  
+DIHEdral C4    C6    C7    H12  
+DIHEdral C5    C4    C3    H5   
+DIHEdral C5    C4    C6    H9   
+DIHEdral C5    C4    C6    H10  
+DIHEdral C6    C4    C3    H5   
+DIHEdral C6    C4    C5    H6   
+DIHEdral C6    C4    C5    H7   
+DIHEdral C6    C4    C5    H8   
+DIHEdral C6    C7    C8    H13  
+DIHEdral C8    C7    C6    H9   
+DIHEdral C8    C7    C6    H10  
+DIHEdral C8    C9    C10   H14  
+DIHEdral C8    C9    C10   H15  
+DIHEdral C8    C9    C10   H16  
+DIHEdral C8    C9    C11   H17  
+DIHEdral C8    C9    C11   H18  
+DIHEdral C9    C8    C7    H11  
+DIHEdral C9    C8    C7    H12  
+DIHEdral C10   C9    C8    H13  
+DIHEdral C10   C9    C11   H17  
+DIHEdral C10   C9    C11   H18  
+DIHEdral C11   C9    C8    H13  
+DIHEdral C11   C9    C10   H14  
+DIHEdral C11   C9    C10   H15  
+DIHEdral C11   C9    C10   H16  
+DIHEdral C11   N     C12   H19  
+DIHEdral C12   N     C11   H17  
+DIHEdral C12   N     C11   H18  
+DIHEdral C13   C14   C15   H20  
+DIHEdral C13   C14   C19   H24  
+DIHEdral C14   C13   C12   H19  
+DIHEdral C14   C15   C16   H21  
+DIHEdral C14   C19   C18   H23  
+DIHEdral C15   C14   C19   H24  
+DIHEdral C15   C16   C17   H22  
+DIHEdral C16   C17   C18   H23  
+DIHEdral C17   C16   C15   H20  
+DIHEdral C17   C18   C19   H24  
+DIHEdral C18   C17   C16   H21  
+DIHEdral C19   C14   C15   H20  
+DIHEdral C19   C18   C17   H22  
+DIHEdral N1    C13   C12   H19  
+DIHEdral N2    N     C11   H17  
+DIHEdral N2    N     C11   H18  
+DIHEdral N2    N     C12   H19  
+DIHEdral H3    C2    C3    H5   
+DIHEdral H4    C2    C3    H5   
+DIHEdral H9    C6    C7    H11  
+DIHEdral H9    C6    C7    H12  
+DIHEdral H10   C6    C7    H11  
+DIHEdral H10   C6    C7    H12  
+DIHEdral H11   C7    C8    H13  
+DIHEdral H12   C7    C8    H13  
+DIHEdral H20   C15   C16   H21  
+DIHEdral H21   C16   C17   H22  
+DIHEdral H22   C17   C18   H23  
+DIHEdral H23   C18   C19   H24  
+DIHEdral C     C1    O1    C2   
+DIHEdral C1    O1    C2    C3   
+DIHEdral O     C1    O1    C2   
+DIHEdral O1    C2    C3    C4   
+DIHEdral C2    C3    C4    C5   
+DIHEdral C2    C3    C4    C6   
+DIHEdral C3    C4    C6    C7   
+DIHEdral C4    C6    C7    C8   
+DIHEdral C5    C4    C6    C7   
+DIHEdral C6    C7    C8    C9   
+DIHEdral C7    C8    C9    C10  
+DIHEdral C7    C8    C9    C11  
+DIHEdral C8    C9    C11   N    
+DIHEdral C9    C11   N     C12  
+DIHEdral C9    C11   N     N2   
+DIHEdral C10   C9    C11   N    
+DIHEdral C11   N     C12   C13  
+DIHEdral C11   N     N2    N1   
+DIHEdral N     C12   C13   C14  
+DIHEdral N     C12   C13   N1   
+DIHEdral N     N2    N1    C13  
+DIHEdral C12   N     N2    N1   
+DIHEdral C12   C13   C14   C15  
+DIHEdral C12   C13   C14   C19  
+DIHEdral C12   C13   N1    N2   
+DIHEdral C13   C12   N     N2   
+DIHEdral C13   C14   C15   C16  
+DIHEdral C13   C14   C19   C18  
+DIHEdral C14   C13   N1    N2   
+DIHEdral C14   C15   C16   C17  
+DIHEdral C14   C19   C18   C17  
+DIHEdral C15   C14   C13   N1   
+DIHEdral C15   C14   C19   C18  
+DIHEdral C15   C16   C17   C18  
+DIHEdral C16   C15   C14   C19  
+DIHEdral C16   C17   C18   C19  
+DIHEdral C19   C14   C13   N1   
+
+{ Improper Dihedrals: aName1 aName2 aName3 aName4 }
+IMPRoper C4    C2    C3    H5   
+IMPRoper C9    C7    C8    H13  
+IMPRoper C13   H19   C12   N    
+IMPRoper C14   C16   C15   H20  
+IMPRoper C15   C17   C16   H21  
+IMPRoper C16   C18   C17   H22  
+IMPRoper C17   C19   C18   H23  
+IMPRoper C14   C18   C19   H24  
+IMPRoper C     O     C1    O1   
+IMPRoper C3    C5    C4    C6   
+IMPRoper C8    C10   C9    C11  
+IMPRoper C11   C12   N     N2   
+IMPRoper C14   C12   C13   N1   
+IMPRoper C15   C19   C14   C13  
+
+END {RESIdue CCC}
+
+set echo=true end

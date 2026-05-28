@@ -1,0 +1,383 @@
+
+Running Job 1 of 3 E5/QChem_input_E5
+qchem E5/QChem_input_E5_43392.0 /tmp/scratch/qchem43392/ 1
+/network/rit/lab/ChenRNALab/bin/Q-Chem6.2/exe/qcprog.exe_s E5/QChem_input_E5_43392.0 /tmp/scratch/qchem43392/
+                  Welcome to Q-Chem
+     A Quantum Leap Into The Future Of Chemistry
+
+
+ Q-Chem 6.2, Q-Chem, Inc., Pleasanton, CA (2024)
+
+ License issued to: SRG Alan Chen, SUNY Albany
+
+ E. Epifanovsky,  A. T. B. Gilbert,  Xintian Feng,  Joonho Lee,  Yuezhi Mao,  
+ N. Mardirossian,  P. Pokhilko,  A. White,  M. Wormit,  M. P. Coons,  
+ A. L. Dempwolff,  Zhengting Gan,  D. Hait,  P. R. Horn,  L. D. Jacobson,  
+ I. Kaliman,  J. Kussmann,  A. W. Lange,  Ka Un Lao,  D. S. Levine,  Jie Liu,  
+ S. C. McKenzie,  A. F. Morrison,  K. D. Nanda,  F. Plasser,  D. R. Rehn,  
+ M. L. Vidal,  Zhi-Qiang You,  Ying Zhu,  Huseyin Aksu,  B. Alam,  
+ B. Albrecht,  A. Aldossary,  E. Alguire,  J. H. Andersen,  
+ J. E. Arias-Martinez,  V. Athavale,  D. Barton,  K. Begam,  A. Behn,  
+ N. Bellonzi,  Y. A. Bernard,  E. J. Berquist,  H. Burton,  A. Carreras,  
+ K. Carter-Fenk,  Mathew Chow,  Romit Chakraborty,  Chandrima Chakravarty,  
+ Junhan Chen,  A. D. Chien,  K. D. Closser,  V. Cofer-Shabica,  L. Cunha,  
+ S. Dasgupta,  Jia Deng,  Joseph Dickinson,  M. de Wergifosse,  
+ M. Diedenhofen,  Hainam Do,  Wenjie Dou,  S. Ehlert,  Po-Tung Fang,  
+ S. Fatehi,  Qingguo Feng,  Jonathan Fetherolf,  T. Friedhoff,  
+ Thomas Froitzheim,  Sarai Folkestad,  B. Ganoe,  J. Gayvert,  Qinghui Ge,  
+ G. Gidofalvi,  M. Gimferrer,  M. Goldey,  Montgomery Gray,  J. Gomes,  
+ C. Gonzalez-Espinoza,  S. Gulania,  A. Gunina,  J. A. Gyamfi,  
+ M. W. D. Hanson-Heine,  P. H. P. Harbach,  A. W. Hauser,  M. F. Herbst,  
+ M. Hernandez Vera,  M. Hodecker,  Z. C. Holden,  S. Houck,  Xunkun Huang,  
+ Kerwin Hui,  B. C. Huynh,  K. Ikeda,  M. Ivanov,  Nayanthara K. Jayadev,  
+ Hyunjun Ji,  Zuxin Jin,  Hanjie Jiang,  Subrata Jana,  B. Kaduk,  
+ S. Kaehler,  R. Kang,  K. Khistyaev,  Jaehoon Kim,  Yongbin Kim,  
+ P. Klunzinger,  Z. Koczor-Benda,  Joong Hoon Koh,  D. Kosenkov,  
+ Saikiran Kotaru,  L. Koulias,  T. Kowalczyk,  C. M. Krauter,  K. Kue,  
+ A. Kunitsa,  T. Kus,  A. Landau,  K. V. Lawler,  D. Lefrancois,  S. Lehtola,  
+ Rain Li,  Shaozhi Li,  Tao E. Li,  Yi-Pei Li,  Jiashu Liang,  M. Liebenthal,  
+ Hung-Hsuan Lin,  You-Sheng Lin,  Fenglai Liu,  Kuan-Yu Liu,  Xiao Liu,  
+ M. Loipersberger,  A. Luenser,  C. Malbon,  Aniket Mandal,  Manisha,  
+ A. Manjanath,  P. Manohar,  E. Mansoor,  S. F. Manzer,  Shan-Ping Mao,  
+ A. V. Marenich,  T. Markovich,  S. Mason,  F. Matz,  S. A. Maurer,  
+ Samuel May,  Alexandra McIsaac,  P. F. McLaughlin,  M. F. S. J. Menger,  
+ J.-M. Mewes,  S. A. Mewes,  P. Morgante,  Mohammad Mostafanejad,  
+ Madhubani Mukherjee,  J. W. Mullinax,  Quyen Nguyen,  Avik Kumar Ojha,  
+ K. J. Oosterbaan,  Eno Paenurk,  Xiaoliang Pan,  G. Paran,  V. Parravicini,  
+ Alexander C. Paul,  Suranjan K. Paul,  F. Pavosevic,  Zheng Pei,  S. Prager,  
+ E. I. Proynov,  E. Ramos,  B. Rana,  A. E. Rask,  A. Rettig,  R. M. Richard,  
+ F. Rob,  E. Rossomme,  T. Scheele,  M. Scheurer,  M. Schneider,  
+ P. E. Schneider,  Tim K. Schramm,  N. Sergueev,  S. M. Sharada,  
+ Hengyuan Shen,  W. Skomorowski,  D. W. Small,  C. J. Stein,  
+ Alistair J. Sterling,  Yingli Su,  Yu-Chuan Su,  E. J. Sundstrom,  
+ J. Talbot,  Zhen Tao,  J. Thirman,  Hung-Yi Tsai,  T. Tsuchimochi,  
+ N. M. Tubman,  C. Utku,  S. P. Veccham,  O. Vydrov,  Rahel Weiss,  
+ J. Wenzel,  Jonathan Wong,  J. Witte,  H. Wu,  Yanze Wu,  A. Yamada,  
+ Chou-Hsun Yang,  Kun Yao,  S. Yeganeh,  S. R. Yost,  Qi Yu,  A. Zech,  
+ F. Zeller,  Chongxiao Zhao,  Igor Ying Zhang,  Xing Zhang,  Yu Zhang,  
+ D. Zuev,  A. Aspuru-Guzik,  A. T. Bell,  N. A. Besley,  K. B. Bravaya,  
+ B. R. Brooks,  D. Casanova,  Jeng-Da Chai,  Hsing-Ta Chen,  S. Coriani,  
+ C. J. Cramer,  A. E. DePrince, III,  R. A. DiStasio Jr.,  A. Dreuw,  
+ B. D. Dunietz,  T. R. Furlani,  W. A. Goddard III,  S. Grimme,  
+ S. Hammes-Schiffer,  T. Head-Gordon,  W. J. Hehre,  Chao-Ping Hsu,  
+ T.-C. Jagau,  Yousung Jung,  A. Klamt,  Jing Kong,  D. S. Lambrecht,  
+ Xiangyuan Li,  WanZhen Liang,  N. J. Mayhall,  C. W. McCurdy,  J. B. Neaton,  
+ T. Neudecker,  C. Ochsenfeld,  J. A. Parkhill,  R. Peverati,  
+ V. A. Rassolov,  Haisheng Ren,  Yihan Shao,  L. V. Slipchenko,  
+ R. P. Steele,  J. E. Subotnik,  A. J. W. Thom,  A. Tkatchenko,  
+ D. G. Truhlar,  T. Van Voorhis,  Fan Wang,  T. A. Wesolowski,  K. B. Whaley,  
+ H. L. Woodcock III,  P. M. Zimmerman,  S. Faraji,  P. M. W. Gill,  
+ M. Head-Gordon,  J. M. Herbert,  A. I. Krylov
+
+ Contributors to earlier versions of Q-Chem not listed above: 
+ R. D. Adamson,  B. Austin,  R. Baer,  J. Baker,  G. J. O. Beran,  
+ K. Brandhorst,  S. T. Brown,  E. F. C. Byrd,  Arup K. Chakraborty,  
+ G. K. L. Chan,  Chun-Min Chang,  Yunqing Chen,  C.-L. Cheng,  
+ Siu Hung Chien,  D. M. Chipman,  D. L. Crittenden,  H. Dachsel,  
+ R. J. Doerksen,  A. D. Dutoi,  R. G. Edgar,  J. Fosso-Tande,  
+ L. Fusti-Molnar,  D. Ghosh,  A. Ghysels,  A. Golubeva-Zadorozhnaya,  
+ J. Gonthier,  M. S. Gordon,  S. R. Gwaltney,  G. Hawkins,  J. E. Herr,  
+ A. Heyden,  S. Hirata,  E. G. Hohenstein,  G. Kedziora,  F. J. Keil,  
+ C. Kelley,  Jihan Kim,  R. A. King,  R. Z. Khaliullin,  P. P. Korambath,  
+ W. Kurlancheek,  A. Laurent,  A. M. Lee,  M. S. Lee,  S. V. Levchenko,  
+ Ching Yeh Lin,  D. Liotard,  E. Livshits,  R. C. Lochan,  I. Lotan,  
+ L. A. Martinez-Martinez,  P. E. Maslen,  N. Nair,  D. P. O'Neill,  
+ D. Neuhauser,  E. Neuscamman,  C. M. Oana,  R. Olivares-Amaya,  R. Olson,  
+ T. M. Perrine,  B. Peters,  P. A. Pieniazek,  A. Prociuk,  Y. M. Rhee,  
+ J. Ritchie,  M. A. Rohrdanz,  E. Rosta,  N. J. Russ,  H. F. Schaefer III,  
+ M. W. Schmidt,  N. E. Schultz,  S. Sharma,  N. Shenvi,  C. D. Sherrill,  
+ A. C. Simmonett,  A. Sodt,  T. Stein,  D. Stuck,  K. S. Thanthiriwatte,  
+ V. Vanovschi,  L. Vogt,  Tao Wang,  A. Warshel,  M. A. Watson,  
+ C. F. Williams,  Q. Wu,  X. Xu,  Jun Yang,  W. Zhang,  Yan Zhao
+
+   Please cite Q-Chem as follows:
+  "Software for the frontiers of quantum chemistry:
+   An overview of developments in the Q-Chem 5 package"
+   J. Chem. Phys. 155, 084801 (2021)
+   https://doi.org/10.1063/5.0055522 (open access)
+
+ Q-Chem 6.2.1 for Intel X86 EM64T Linux
+
+ Parts of Q-Chem use Armadillo 9.900.5 (Nocturnal Misbehaviour).
+ http://arma.sourceforge.net/
+
+ Q-Chem begins on Mon Aug  4 14:11:45 2025  
+
+ Host: 
+0
+
+     Scratch files written to /tmp/scratch/qchem43392//
+ Sep124 |scratch|qcdevops|jenkins|workspace|build_RNUM -1
+ Processing $rem in /network/rit/lab/ChenRNALab/bin/Q-Chem6.2/config/preferences:
+ Processing $rem in /network/rit/home/ej276743/.qchemrc:
+
+	 WARNING: BrianQC module will not be invoked for the SCF part
+	 as one of the requested features requires GEN_SCFMAN = FALSE.
+
+ Checking the input file for inconsistencies... 	...done.
+
+--------------------------------------------------------------
+User input:
+--------------------------------------------------------------
+$molecule
+-3 1
+C   3.337  -0.122  -1.919
+C   2.654   0.311  -0.646
+C   1.464  -0.205  -0.263
+C   0.676  -1.254  -1.000
+O   1.450  -2.434  -1.118
+P   0.522  -3.587  -2.014
+O   1.845  -4.031  -2.702
+O   0.195  -4.270  -0.652
+O  -0.406  -4.740  -2.910
+P  -1.248  -3.934  -4.189
+O  -1.866  -5.311  -4.553
+O  -1.898  -3.023  -3.113
+O  -2.090  -3.128  -5.467
+C   3.389   1.330   0.209
+C   4.734   0.756   0.678
+C   5.604   1.694   1.467
+C   6.962   1.699   1.439
+C   7.793   0.749   0.604
+C   7.754   2.625   2.321
+N   8.107   3.903   1.716
+C   7.829   4.393   0.474
+C   8.390   5.651   0.477
+C   8.389   6.607  -0.610
+C   8.494   7.976  -0.324
+C   8.524   8.917  -1.354
+C   8.454   8.502  -2.682
+C   8.345   7.143  -2.978
+C   8.309   6.198  -1.949
+N   8.965   5.884   1.699
+N   8.796   4.804   2.450
+H   2.745  -0.802  -2.525
+H   4.274  -0.638  -1.699
+H   3.557   0.754  -2.538
+H   1.006   0.111   0.672
+H   0.396  -0.883  -1.994
+H  -0.246  -1.474  -0.451
+H   2.790   1.620   1.083
+H   3.546   2.245  -0.377
+H   5.276   0.444  -0.212
+H   4.547  -0.142   1.288
+H   5.080   2.376   2.129
+H   7.216   0.118  -0.078
+H   8.357   0.073   1.257
+H   8.502   1.312  -0.014
+H   8.700   2.151   2.622
+H   7.204   2.859   3.240
+H   7.273   3.839  -0.262
+H   8.548   8.313   0.709
+H   8.602   9.974  -1.118
+H   8.481   9.230  -3.485
+H   8.289   6.812  -4.015
+H   8.234   5.146  -2.207
+$end
+
+$rem
+JOBTYPE OPT
+METHOD HF
+UNRESTRICTED FALSE
+BASIS 6-31G+G*
+THRESH = 14
+scf_algorithm rca_diis
+$end
+
+--------------------------------------------------------------
+ ----------------------------------------------------------------
+             Standard Nuclear Orientation (Angstroms)
+    I     Atom           X                Y                Z
+ ----------------------------------------------------------------
+    1      C      -1.2985055008    -0.3599305517     0.4605181625
+    2      C      -1.1541789502     0.3358535363    -0.8697304420
+    3      C      -2.2241189685     0.6208676365    -1.6462871495
+    4      C      -3.6613750253     0.3194158353    -1.3177512481
+    5      O      -4.0227303384     0.9787199562    -0.1176927437
+    6      P      -5.6625607495     0.5602010642     0.2417612305
+    7      O      -5.2613138808     0.5160186782     1.7443782366
+    8      O      -6.0633727275     1.9574916048    -0.3198355140
+    9      O      -7.3023911607     0.1416821722     0.6012152047
+   10      P      -7.5666581399    -1.5274242177     0.2288070644
+   11      O      -9.0433651512    -1.3152956924     0.6587918217
+   12      O      -7.1019273897    -1.2209525074    -1.2204332264
+   13      O      -7.8307013607    -3.1956897827    -0.1440939711
+   14      C       0.2529791164     0.7382748430    -1.2790888028
+   15      C       0.8344380203     1.7352297466    -0.2659508737
+   16      C       2.2578900517     2.1539741792    -0.5061641421
+   17      C       3.1518313365     2.4556017294     0.4710066722
+   18      C       2.8325713345     2.4143306083     1.9497411804
+   19      C       4.5359900070     2.9395417465     0.1354908982
+   20      N       5.5499316211     1.8967009908     0.0442573437
+   21      C       5.4397733101     0.5478883187     0.2131286624
+   22      C       6.7127536041     0.0761370978    -0.0198218833
+   23      C       7.1542605982    -1.3013418912     0.0361174495
+   24      C       8.2690698251    -1.6989303050    -0.7162826044
+   25      C       8.7330447810    -3.0137353297    -0.6588719146
+   26      C       8.0921468603    -3.9461352530     0.1538944960
+   27      C       6.9796284215    -3.5627658451     0.9033667238
+   28      C       6.5086004456    -2.2483107086     0.8441861508
+   29      N       7.5328775679     1.1294259826    -0.3299463891
+   30      N       6.8150446823     2.2434665544    -0.2790390934
+   31      H      -2.3124898128    -0.6827637665     0.6789547216
+   32      H      -1.0005627323     0.3011303431     1.2771292082
+   33      H      -0.6637189948    -1.2518245100     0.4830627622
+   34      H      -2.0907478336     1.1434263655    -2.5912683743
+   35      H      -3.8026773709    -0.7636893799    -1.2129002112
+   36      H      -4.3050100954     0.6652206629    -2.1338627097
+   37      H       0.2609651158     1.1881286384    -2.2812588415
+   38      H       0.8815143660    -0.1599682585    -1.3371643629
+   39      H       0.7694649068     1.2688333271     0.7145902394
+   40      H       0.2036533631     2.6381777686    -0.2495622886
+   41      H       2.5489977929     2.2537090964    -1.5469586604
+   42      H       1.8466151175     2.0074686327     2.1917487648
+   43      H       2.8664175260     3.4270222502     2.3678214044
+   44      H       3.5660431428     1.7929144950     2.4764622835
+   45      H       4.8881108571     3.6505280766     0.8975291816
+   46      H       4.5462489473     3.4661896813    -0.8259422544
+   47      H       4.5108036419     0.0633748085     0.4580980765
+   48      H       8.7774738517    -0.9806359970    -1.3559330033
+   49      H       9.5951546867    -3.3086884558    -1.2494632825
+   50      H       8.4522264472    -4.9675806012     0.2040352173
+   51      H       6.4733104850    -4.2878134137     1.5405591362
+   52      H       5.6471333004    -1.9735549471     1.4452490670
+ ----------------------------------------------------------------
+ Molecular Point Group                 C1    NOp =  1
+ Largest Abelian Subgroup              C1    NOp =  1
+ Nuclear Repulsion Energy =        2955.66827365 hartrees
+ There are      120 alpha and      120 beta electrons
+ Requested basis set is 6-31+G(d)
+ There are 196 shells and 622 basis functions
+
+ Total QAlloc Memory Limit   8000 MB
+ Mega-Array Size       188 MB
+ MEM_STATIC part       192 MB
+
+ -----------------------------------------------------------------------
+                STARTING GEOMETRY OPTIMIZER USING LIBOPT3
+                by Peter F. McLaughlin, Yu Zhang, Evgeny Epifanovsky
+ -----------------------------------------------------------------------
+
+              Initial Energy and Gradient Calculation
+   -- Checking Topology for Ill-Behaving Coordinates --
+
+ -------------------------------------------
+   Coordinate       |  Removed | Additions 
+ -------------------------------------------
+	Bonds                     0          0
+	Angles                    2          0
+	Torsions                  3          3
+	Co-Linear Type5s          0          3
+	Co-Linear Type6s          0          3
+ -------------------------------------------
+
+ ** Ill-Behaving Topology Definitions (No action needed.) **
+
+  Ill-Defined Angles Removed: 
+   5   6   9,   9  10  13
+
+  Ill-Defined Torsions Removed: 
+   4   5   6   9,   5   6   9  10,   6   9  10  13
+
+     Done Checking Topology
+ ----------------------------------------------------------------
+             Standard Nuclear Orientation (Angstroms)
+    I     Atom           X                Y                Z
+ ----------------------------------------------------------------
+    1      C      -1.2985055008    -0.3599305517     0.4605181625
+    2      C      -1.1541789502     0.3358535363    -0.8697304420
+    3      C      -2.2241189685     0.6208676365    -1.6462871495
+    4      C      -3.6613750253     0.3194158353    -1.3177512481
+    5      O      -4.0227303384     0.9787199562    -0.1176927437
+    6      P      -5.6625607495     0.5602010642     0.2417612305
+    7      O      -5.2613138808     0.5160186782     1.7443782366
+    8      O      -6.0633727275     1.9574916048    -0.3198355140
+    9      O      -7.3023911607     0.1416821722     0.6012152047
+   10      P      -7.5666581399    -1.5274242177     0.2288070644
+   11      O      -9.0433651512    -1.3152956924     0.6587918217
+   12      O      -7.1019273897    -1.2209525074    -1.2204332264
+   13      O      -7.8307013607    -3.1956897827    -0.1440939711
+   14      C       0.2529791164     0.7382748430    -1.2790888028
+   15      C       0.8344380203     1.7352297466    -0.2659508737
+   16      C       2.2578900517     2.1539741792    -0.5061641421
+   17      C       3.1518313365     2.4556017294     0.4710066722
+   18      C       2.8325713345     2.4143306083     1.9497411804
+   19      C       4.5359900070     2.9395417465     0.1354908982
+   20      N       5.5499316211     1.8967009908     0.0442573437
+   21      C       5.4397733101     0.5478883187     0.2131286624
+   22      C       6.7127536041     0.0761370978    -0.0198218833
+   23      C       7.1542605982    -1.3013418912     0.0361174495
+   24      C       8.2690698251    -1.6989303050    -0.7162826044
+   25      C       8.7330447810    -3.0137353297    -0.6588719146
+   26      C       8.0921468603    -3.9461352530     0.1538944960
+   27      C       6.9796284215    -3.5627658451     0.9033667238
+   28      C       6.5086004456    -2.2483107086     0.8441861508
+   29      N       7.5328775679     1.1294259826    -0.3299463891
+   30      N       6.8150446823     2.2434665544    -0.2790390934
+   31      H      -2.3124898128    -0.6827637665     0.6789547216
+   32      H      -1.0005627323     0.3011303431     1.2771292082
+   33      H      -0.6637189948    -1.2518245100     0.4830627622
+   34      H      -2.0907478336     1.1434263655    -2.5912683743
+   35      H      -3.8026773709    -0.7636893799    -1.2129002112
+   36      H      -4.3050100954     0.6652206629    -2.1338627097
+   37      H       0.2609651158     1.1881286384    -2.2812588415
+   38      H       0.8815143660    -0.1599682585    -1.3371643629
+   39      H       0.7694649068     1.2688333271     0.7145902394
+   40      H       0.2036533631     2.6381777686    -0.2495622886
+   41      H       2.5489977929     2.2537090964    -1.5469586604
+   42      H       1.8466151175     2.0074686327     2.1917487648
+   43      H       2.8664175260     3.4270222502     2.3678214044
+   44      H       3.5660431428     1.7929144950     2.4764622835
+   45      H       4.8881108571     3.6505280766     0.8975291816
+   46      H       4.5462489473     3.4661896813    -0.8259422544
+   47      H       4.5108036419     0.0633748085     0.4580980765
+   48      H       8.7774738517    -0.9806359970    -1.3559330033
+   49      H       9.5951546867    -3.3086884558    -1.2494632825
+   50      H       8.4522264472    -4.9675806012     0.2040352173
+   51      H       6.4733104850    -4.2878134137     1.5405591362
+   52      H       5.6471333004    -1.9735549471     1.4452490670
+ ----------------------------------------------------------------
+ Molecular Point Group                 C1    NOp =  1
+ Largest Abelian Subgroup              C1    NOp =  1
+ Nuclear Repulsion Energy =        2955.66827365 hartrees
+ There are      120 alpha and      120 beta electrons
+ Requested basis set is 6-31+G(d)
+ There are 196 shells and 622 basis functions
+ A cutoff of  1.0D-14 yielded  11256 shell pairs
+ There are    117232 function pairs
+ Smallest overlap matrix eigenvalue = 1.08E-06
+
+ Scale SEOQF with 1.000000e-02/1.000000e-01/1.000000e-01
+
+ Standard Electronic Orientation quadrupole field applied
+ Nucleus-field energy     =     0.0000000702 hartrees
+ Guess from superposition of atomic densities
+ Warning:  Energy on first SCF cycle will be non-variational
+ SAD guess density has 237.000000 electrons
+ A restricted Hartree-Fock SCF calculation will be
+ performed using Relaxed Constraint Minimization + Pulay DIIS
+ SCF converges when DIIS error is below 1.0E-08
+ using 256 threads for integral computing
+ -------------------------------------------------------
+ OpenMP Integral computing Module                
+ Release: version 1.0, May 2013, Q-Chem Inc. Pittsburgh 
+ -------------------------------------------------------
+ ---------------------------------------
+  Cycle       Energy         DIIS Error
+ ---------------------------------------
+    1   -2072.5304397958      2.98E-02
+    2   -2061.8844394433      4.03E-03
+    3   -2061.9478641219      3.35E-03
+    4   -2062.4908672981      2.40E-03
+    5   -2062.6214480462      6.01E-04 Done RCA. Switching to DIIS
+    6   -2062.7178417509      4.83E-04
+    7   -2062.7271682071      1.15E-04
+    8   -2062.7277943124      9.66E-05
+    9   -2062.7281363915      7.16E-05
+   10   -2062.7283129156      5.39E-05
+   11   -2062.7283819958      4.35E-05
+   12   -2062.7284254222      3.51E-05
+   13   -2062.7284676220      2.48E-05
+   14   -2062.7284992961      1.38E-05
+   15   -2062.7285127565      5.64E-06
+   16   -2062.7285154455      2.58E-06
